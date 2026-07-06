@@ -53,7 +53,7 @@ export const projectsData: ProjectCard[] = [
     tags: ["GoHighLevel", "Funnels", "CRM Workflows", "API triggers"],
     category: "GoHighLevel Ecosystem",
     imageAlt: "A high-tech digital screenshot of a sophisticated website dashboard with glowing cyan data lines, glassmorphic UI elements, and a clean automation workflow diagram in the background.",
-    imageUrl: "/src/assets/images/regenerated_image_1782889904436.png",
+    imageUrl: "/images/regenerated_image_1782889904436.png",
     externalUrl: "https://www.uplending.ca",
     buttonText: "Visit website"
   },
@@ -64,7 +64,7 @@ export const projectsData: ProjectCard[] = [
     tags: ["React", "TypeScript", "Vite", "Tailwind CSS"],
     category: "Web Application",
     imageAlt: "A highly-polished visual of a PDF editor tool showing an interactive workspace with document layout options, custom inputs, and dynamic styling controls.",
-    imageUrl: "/src/assets/images/regenerated_image_1783181019802.png",
+    imageUrl: "/images/regenerated_image_1783181019802.png",
     externalUrl: "https://pdfdoer.vercel.app/",
     buttonText: "Live App"
   },
@@ -75,7 +75,7 @@ export const projectsData: ProjectCard[] = [
     tags: ["Python", "OCR Automation", "Google Sheets API", "Drive API"],
     category: "Python Automation",
     imageAlt: "A minimalist abstract visualization of code and data flow. Vertical light beams represent data extraction, with subtle Python logos and terminal symbols integrated into a matrix-like dark digital space with vibrant cyan accents.",
-    imageUrl: "/src/assets/images/regenerated_image_1782980963156.png",
+    imageUrl: "/images/regenerated_image_1782980963156.png",
     externalUrl: "https://ai-document-extractor-demo.vercel.app/",
     buttonText: "Live Demo"
   },
@@ -86,7 +86,7 @@ export const projectsData: ProjectCard[] = [
     tags: ["GoHighLevel", "Lead Management", "CRM Workflows", "Email Personalization"],
     category: "GoHighLevel Ecosystem",
     imageAlt: "A highly-polished flowchart visualization of a CRM automated workflow tracking lead intake, instant pipeline opportunity creation, customized email replies, and real-time slack/push notifications.",
-    imageUrl: "/src/assets/images/regenerated_image_1783338744125.png"
+    imageUrl: "/images/regenerated_image_1783338744125.png"
   }
 ];
 
