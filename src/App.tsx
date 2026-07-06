@@ -136,7 +136,7 @@ export default function App() {
       </header>
 
       <section id="hero" className="relative pt-12 md:pt-20 pb-16 md:pb-24 w-full px-6 md:px-12 z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
           <div className="lg:col-span-7 space-y-6 md:space-y-8">
             
@@ -191,7 +191,7 @@ export default function App() {
       <FavoriteTools />
 
       <section id="about" className="py-16 md:py-24 w-full px-6 md:px-12 border-t border-white/5 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-5 space-y-4">
             <span className="text-xs font-mono text-brand-purple tracking-widest uppercase block">ABOUT THE ARCHITECT</span>
             <h2 className="text-3xl font-sans font-bold text-white tracking-tight">
@@ -227,7 +227,7 @@ export default function App() {
       </section>
 
       <section id="process" className="py-16 md:py-24 w-full px-6 md:px-12 relative z-10">
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-16 px-2">
           <span className="text-xs font-mono text-brand-purple tracking-widest uppercase block mb-2">METHODOLOGY</span>
           <h2 className="text-3xl md:text-4xl font-sans font-bold text-white tracking-tight">
             How I Build Digital Systems
@@ -237,7 +237,7 @@ export default function App() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6">
           {processSteps.map((step) => (
             <div key={step.id} className="bg-white/[0.01] border border-white/5 rounded-2xl p-5 flex flex-col justify-between glass-panel relative group hover:border-white/10 transition-colors">
               <div className="space-y-4">
@@ -264,7 +264,7 @@ export default function App() {
       </section>
 
       <section id="why-me" className="py-16 md:py-24 w-full px-6 md:px-12 border-t border-white/5 relative z-10">
-        <div className="bg-gradient-to-tr from-[#0a0d14] to-[#120e18] border border-white/10 rounded-3xl p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-2xl relative overflow-hidden">
+        <div className="max-w-7xl mx-auto bg-gradient-to-tr from-[#0a0d14] to-[#120e18] border border-white/10 rounded-3xl p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-2xl relative overflow-hidden">
           
           <div className="absolute top-0 right-0 w-80 h-80 bg-brand-cyan/5 rounded-full blur-3xl pointer-events-none" />
           <div className="absolute bottom-0 left-0 w-80 h-80 bg-brand-purple/5 rounded-full blur-3xl pointer-events-none" />
