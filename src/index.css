@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-cyan: #00f2ff;
+  --color-brand-purple: #bc13fe;
+  --color-brand-blue: #2962ff;
+  --color-dark-void: #0a0a0c;
+  --color-glass-surface: rgba(255, 255, 255, 0.03);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 242, 255, 0.2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 242, 255, 0.4);
+}
+
+.glass-panel {
+  background: rgba(10, 10, 12, 0.7);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-card-neon {
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-neon:hover {
+  border-color: rgba(0, 242, 255, 0.3);
+  box-shadow: 0 0 30px rgba(0, 242, 255, 0.12), inset 0 0 12px rgba(0, 242, 255, 0.05);
+  transform: translateY(-4px);
+}
+
+.glass-card-purple:hover {
+  border-color: rgba(188, 19, 254, 0.3);
+  box-shadow: 0 0 30px rgba(188, 19, 254, 0.12), inset 0 0 12px rgba(188, 19, 254, 0.05);
+  transform: translateY(-4px);
+}
+
+.neon-grid {
+  background-size: 50px 50px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+}
+
+@keyframes grid-flow {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 50px 50px;
+  }
+}
+
+.animated-grid {
+  animation: grid-flow 20s linear infinite;
+}
+
+.neon-glow-cyan {
+  text-shadow: 0 0 15px rgba(0, 242, 255, 0.5);
+}
+
+.neon-glow-purple {
+  text-shadow: 0 0 15px rgba(188, 19, 254, 0.5);
+}
+
+.shadow-glow-cyan {
+  box-shadow: 0 0 40px rgba(0, 242, 255, 0.2);
+}
+
+.shadow-glow-purple {
+  box-shadow: 0 0 40px rgba(188, 19, 254, 0.2);
+}
+
+html {
+  background-color: #0a0a0c;
+  color: #e2e8f0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light Mode Core Variables and Overrides */
+html.light {
+  background-color: #f8fafc !important;
+  color: #334155 !important;
+  
+  /* Update Tailwind theme properties to accessible, high-contrast equivalents */
+  --color-brand-cyan: #0891b2; /* cyan-600 */
+  --color-brand-purple: #7c3aed; /* purple-600 */
+  --color-brand-blue: #1d4ed8; /* blue-700 */
+  --color-dark-void: #f8fafc;
+  --color-glass-surface: rgba(15, 23, 42, 0.02);
+}
+
+/* Smooth theme transitions for core containers */
+html, body, #root, .min-h-screen, header, section, div, p, h1, h2, h3, h4, span, button, a, input, select, textarea, pre {
+  transition-property: background-color, border-color, text-decoration-color, fill, stroke, color, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 250ms;
+}
+
+/* Scrollbar adjustment for light mode */
+html.light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+html.light ::-webkit-scrollbar-thumb {
+  background: rgba(0, 180, 216, 0.2);
+}
+html.light ::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 180, 216, 0.4);
+}
+
+/* Comprehensive Light Mode Element Overrides */
+
+/* Backgrounds & Sections */
+html.light,
+html.light body,
+html.light #root,
+html.light main,
+html.light section,
+html.light #services,
+html.light #work,
+html.light #ghl-automation-simulator,
+html.light #about,
+html.light #contact {
+  background-color: #f8fafc !important;
+  background-image: none !important;
+  color: #334155 !important;
+}
+
+/* Typography & Contrast */
+html.light h1,
+html.light h2,
+html.light h3,
+html.light h4,
+html.light h5,
+html.light h6,
+html.light .text-white,
+html.light strong,
+html.light b {
+  color: #0f172a !important;
+}
+
+html.light p,
+html.light .text-slate-300,
+html.light .text-slate-400 {
+  color: #475569 !important;
+}
+
+html.light .text-slate-500 {
+  color: #64748b !important;
+}
+
+html.light .text-emerald-400 {
+  color: #16a34a !important; /* emerald-600 */
+}
+
+html.light .text-blue-400 {
+  color: #2563eb !important; /* blue-600 */
+}
+
+/* Borders */
+html.light .border-white\/5,
+html.light .border-white\/10,
+html.light .border-white\/20,
+html.light .border-brand-cyan\/30,
+html.light .border-brand-purple\/20,
+html.light border-t,
+html.light border-b {
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Header & Navigation */
+html.light header {
+  background-color: rgba(248, 250, 252, 0.85) !important;
+  border-bottom-color: rgba(15, 23, 42, 0.08) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+html.light header a,
+html.light header span {
+  color: #0f172a !important;
+}
+
+html.light header nav a {
+  color: #475569 !important;
+}
+
+html.light header nav a:hover {
+  color: #0f172a !important;
+}
+
+/* Footer styling */
+html.light footer {
+  background-color: #f1f5f9 !important;
+  border-top-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Cards & Panels */
+html.light .stacked-service-card,
+html.light .glass-panel,
+html.light .glass-card-neon,
+html.light .glass-card-purple,
+html.light div[class*="bg-[#0c0d12]"],
+html.light div[class*="bg-[#0d0e14]"],
+html.light div[class*="bg-[#0b0c10]"],
+html.light div[class*="bg-[#050608]"],
+html.light div[class*="bg-black/"],
+html.light div[class*="bg-dark-void/"],
+html.light div[class*="bg-white/5"],
+html.light div[class*="bg-[#0d0f14]"],
+html.light div[class*="bg-[#070709]"],
+html.light div[class*="bg-[#040507]"],
+html.light div[class*="bg-[#0a0c0f]"],
+html.light div[class*="bg-[#0c0c10]"],
+html.light pre[class*="bg-black/"] {
+  background-color: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  color: #334155 !important;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.03), 0 8px 10px -6px rgba(15, 23, 42, 0.03) !important;
+  backdrop-filter: none !important;
+}
+
+/* Specific elements inside cards/panels */
+html.light .stacked-service-card {
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.06) !important;
+}
+
+html.light .stacked-service-card h3,
+html.light .stacked-service-card p {
+  color: #334155 !important;
+}
+
+html.light .stacked-service-card span {
+  color: #64748b !important;
+}
+
+/* Grid & Layout Overlay overrides */
+html.light .neon-grid {
+  background-image: 
+    linear-gradient(to right, rgba(15, 23, 42, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.025) 1px, transparent 1px) !important;
+}
+
+/* Glow effects in light mode */
+html.light .shadow-glow-cyan {
+  box-shadow: 0 10px 25px rgba(0, 180, 216, 0.1) !important;
+}
+
+html.light .shadow-2xl {
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.04) !important;
+}
+
+/* Gradients for sections/cards */
+html.light .bg-gradient-to-tr.from-\[\#0a0d14\] {
+  background-image: linear-gradient(to top right, #f1f5f9, #ffffff) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Buttons and interactivity */
+html.light button.bg-white\/5,
+html.light a.bg-white\/5,
+html.light button[class*="bg-white/0.01"],
+html.light button[class*="bg-white/[0.01]"],
+html.light button[class*="bg-white/0.03"],
+html.light button[class*="bg-white/[0.03]"] {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  color: #475569 !important;
+}
+
+html.light button.bg-white\/5:hover,
+html.light a.bg-white\/5:hover,
+html.light button[class*="bg-white/0.01"]:hover,
+html.light button[class*="bg-white/[0.01]"]:hover,
+html.light button[class*="bg-white/0.03"]:hover,
+html.light button[class*="bg-white/[0.03]"]:hover {
+  background-color: rgba(15, 23, 42, 0.08) !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  color: #0f172a !important;
+}
+
+/* Keep gradient action button backgrounds perfectly colorful */
+html.light button[class*="bg-gradient-to-r"],
+html.light a[class*="bg-gradient-to-r"] {
+  color: #ffffff !important;
+}
+
+/* Skill badges */
+html.light #skills span {
+  background-color: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+  color: #475569 !important;
+}
+
+html.light #skills span:hover {
+  border-color: var(--color-brand-cyan) !important;
+  color: var(--color-brand-cyan) !important;
+}
+
+/* Code Syntax & Console adjustments in light mode */
+html.light .bg-\[\#0c0c10\],
+html.light [class*="bg-[#0c0c10]"],
+html.light .bg-black\/40 {
+  background-color: #f1f5f9 !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+html.light .font-mono {
+  color: #334155 !important;
+}
+
+html.light .font-mono span.text-purple-400 {
+  color: #7c3aed !important; /* purple-600 */
+}
+
+html.light .font-mono span.text-brand-cyan {
+  color: #0891b2 !important; /* cyan-600 */
+}
+
+html.light .font-mono span.text-pink-400 {
+  color: #db2777 !important; /* pink-600 */
+}
+
+html.light .font-mono span.text-slate-300,
+html.light .font-mono span.text-slate-400 {
+  color: #334155 !important;
+}
+
+html.light .font-mono span.text-amber-300 {
+  color: #b45309 !important; /* amber-700 */
+}
+
+html.light .font-mono span.text-emerald-400 {
+  color: #16a34a !important; /* emerald-600 */
+}
+
+/* Contact Modal Details */
+html.light #contact-modal .relative > div:first-child {
+  background-color: #f1f5f9 !important;
+  border-bottom-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+html.light #contact-modal input,
+html.light #contact-modal select,
+html.light #contact-modal textarea {
+  background-color: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  color: #0f172a !important;
+}
+
+html.light #contact-modal input::placeholder,
+html.light #contact-modal textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+html.light #contact-modal select option {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+/* Mobile Bottom Navigation Styles & Light Mode Override */
+.mobile-bottom-nav {
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.4);
+}
+
+html.light .mobile-bottom-nav {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  box-shadow: 0 -10px 35px rgba(15, 23, 42, 0.05) !important;
+}
+
+html.light .mobile-bottom-nav a,
+html.light .mobile-bottom-nav button {
+  color: #475569 !important;
+}
+
+html.light .mobile-bottom-nav a:hover,
+html.light .mobile-bottom-nav button:hover {
+  color: #0891b2 !important;
+}
+
